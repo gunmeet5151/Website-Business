@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sochsmart.in/sitemap.xml
+Sitemap: https://webloom.in/sitemap.xml

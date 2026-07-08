@@ -59,7 +59,7 @@ export default function Hero() {
 
         {/* Stats */}
         <div style={{ display: 'flex', gap: '48px', justifyContent: 'center', flexWrap: 'wrap' }}>
-          {[['50+', 'Projects Delivered'], ['98%', 'Client Satisfaction'], ['3x', 'Avg Traffic Growth'], ['48h', 'First Draft']].map(([num, label]) => (
+          {[['100%', 'Custom Design'], ['7–15 Days', 'Average Delivery'], ['SEO Ready', 'Built-In'], ['Within 24h', 'Initial Response']].map(([num, label]) => (
             <div key={label} style={{ textAlign: 'center' }}>
               <div style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: '32px', fontWeight: 700, background: 'linear-gradient(135deg,#3b82f6,#8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>{num}</div>
               <div style={{ fontSize: '13px', color: '#555', marginTop: '4px' }}>{label}</div>
@@ -68,15 +68,8 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Scroll indicator */}
-      <div style={{ position: 'absolute', bottom: '40px', left: '50%', transform: 'translateX(-50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', opacity: 0.4 }}>
-        <span style={{ fontSize: '11px', letterSpacing: '0.1em', textTransform: 'uppercase' }}>Scroll</span>
-        <div style={{ width: '1px', height: '40px', background: 'linear-gradient(to bottom, #3b82f6, transparent)', animation: 'scrollLine 2s ease-in-out infinite' }} />
-      </div>
-
       <style>{`
         @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: 0.4 } }
-        @keyframes scrollLine { 0% { transform: scaleY(0); transformOrigin: top } 100% { transform: scaleY(1); opacity: 0; transformOrigin: top } }
       `}</style>
     </section>
   )

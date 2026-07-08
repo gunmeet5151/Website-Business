@@ -11,7 +11,7 @@ export function Loader() {
         fontFamily: 'Space Grotesk, sans-serif', fontSize: '28px', fontWeight: 700,
         background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)', WebkitBackgroundClip: 'text',
         WebkitTextFillColor: 'transparent', marginBottom: '32px', letterSpacing: '0.05em'
-      }}>SOCHSMART</div>
+      }}>WebLoom</div>
       <div style={{ width: '200px', height: '2px', background: '#1e1e1e', borderRadius: '2px', overflow: 'hidden' }}>
         <div style={{
           height: '100%', background: 'linear-gradient(90deg, #3b82f6, #8b5cf6)',
@@ -48,9 +48,12 @@ export function ScrollProgress() {
 }
 
 export function WhatsAppButton() {
+  const message = `Hi WebLoom Team! 👋\n\nI'm interested in your web development services and would like to discuss my project.\n\nCould you please guide me on the next steps?\n\nLooking forward to hearing from you.`
+  const whatsappLink = `https://wa.me/918218410090?text=${encodeURIComponent(message)}`
+  
   return (
     <a
-      href="https://wa.me/919999999999?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20website%20project"
+      href={whatsappLink}
       target="_blank" rel="noopener noreferrer"
       style={{
         position: 'fixed', bottom: '32px', right: '32px', zIndex: 999,

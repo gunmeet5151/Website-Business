@@ -28,7 +28,6 @@ body {
   font-size: 16px;
   line-height: 1.6;
   overflow-x: hidden;
-  cursor: none;
 }
 
 body::-webkit-scrollbar { width: 4px; }
@@ -36,7 +35,7 @@ body::-webkit-scrollbar-track { background: var(--bg); }
 body::-webkit-scrollbar-thumb { background: var(--grad-primary); border-radius: 4px; }
 
 a { color: inherit; text-decoration: none; }
-button { cursor: none; font-family: var(--font-body); }
+button { font-family: var(--font-body); }
 img { max-width: 100%; display: block; }
 
 /* Typography */

@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Home from './pages/Home'
 import DemoSite from './pages/DemoSite'
-import Cursor from './components/Cursor'
 import Loader from './components/Loader'
 import ScrollProgress from './components/ScrollProgress'
 import WhatsAppButton from './components/WhatsAppButton'
@@ -19,7 +18,6 @@ export default function App() {
 
   return (
     <BrowserRouter>
-      <Cursor />
       <ScrollProgress />
       <WhatsAppButton />
       <Routes>

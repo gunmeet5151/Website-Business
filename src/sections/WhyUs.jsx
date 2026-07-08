@@ -19,7 +19,7 @@ export default function WhyUs() {
     <section className="section" id="why-us" ref={ref}>
       <div className="container">
         <div style={{ textAlign: 'center', marginBottom: '64px' }}>
-          <span className="eyebrow">Why SOCHSMART</span>
+          <span className="eyebrow">Why WebLoom</span>
           <h2 className="display" style={{ fontSize: 'clamp(32px, 4vw, 52px)', fontWeight: 700, letterSpacing: '-0.02em', marginBottom: '16px' }}>
             Built to Win Business,<br />
             <span className="grad-text">Not Just Look Good</span>

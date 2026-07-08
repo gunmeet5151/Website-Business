@@ -37,8 +37,8 @@ export default function Navbar() {
     }}>
       <div className="container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <Link to="/" style={{ fontFamily: 'Space Grotesk, sans-serif', fontWeight: 700, fontSize: '20px' }}>
-          <span style={{ background: 'linear-gradient(135deg,#3b82f6,#8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>SOCH</span>
-          <span style={{ color: 'white' }}>SMART</span>
+          <span style={{ background: 'linear-gradient(135deg,#3b82f6,#8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Web</span>
+          <span style={{ color: 'white' }}>Loom</span>
         </Link>
 
         {/* Desktop links */}
@@ -52,10 +52,6 @@ export default function Navbar() {
             onMouseLeave={e => e.target.style.color = '#aaa'}
             >{l.label}</button>
           ))}
-          <button className="btn-primary" style={{ padding: '10px 22px', fontSize: '13px' }}
-            onClick={() => scrollTo('#contact')}>
-            Book Free Call
-          </button>
         </div>
 
         {/* Mobile hamburger */}
@@ -85,7 +81,6 @@ export default function Navbar() {
               fontSize: '16px', fontWeight: 500, textAlign: 'left', padding: '4px 0'
             }}>{l.label}</button>
           ))}
-          <button className="btn-primary" onClick={() => scrollTo('#contact')}>Book Free Call</button>
         </div>
       )}
 

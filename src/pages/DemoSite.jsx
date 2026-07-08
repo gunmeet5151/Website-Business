@@ -31,7 +31,7 @@ export default function DemoSite() {
   const Component = map[slug]
 
   useEffect(() => {
-    if (meta) document.title = `${meta.title} — Concept by SOCHSMART`
+    if (meta) document.title = `${meta.title} — Concept by WebLoom`
     window.scrollTo(0, 0)
   }, [slug])
 
@@ -53,7 +53,7 @@ export default function DemoSite() {
         display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap'
       }}>
         <span style={{ fontSize: '12px', color: '#888' }}>
-          🎨 Concept demo by <strong style={{ color: '#3b82f6' }}>SOCHSMART</strong> — showcasing design for {meta.industry}
+          🎨 Concept demo by <strong style={{ color: '#3b82f6' }}>WebLoom</strong> — showcasing design for {meta.industry}
         </span>
         <Link to="/#gallery" style={{ fontSize: '12px', color: '#fff', background: '#1a1a1a', padding: '6px 14px', borderRadius: '100px', border: '1px solid #2a2a2a' }}>
           ← Back to Gallery

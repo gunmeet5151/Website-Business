@@ -2,10 +2,10 @@ import React from 'react'
 import { useInView } from '../hooks/useInView'
 
 const plans = [
-  { name: 'Starter', price: '₹15,999', delivery: '5-7 days', features: ['1-3 Page Website', 'Mobile Responsive', 'Basic SEO Setup', 'Contact Form', 'Google Business Listing', '1 Round of Revisions'], cta: 'Get Started' },
-  { name: 'Business', price: '₹34,999', delivery: '7-10 days', features: ['5-7 Page Website', 'Custom Design', 'Advanced SEO', 'Booking/Form Integration', 'Speed Optimization', '3 Rounds of Revisions', '1 Month Free Support'], cta: 'Most Popular', featured: true },
-  { name: 'Premium', price: '₹59,999', delivery: '10-14 days', features: ['Unlimited Pages', 'Fully Custom UI/UX', 'Advanced Animations', 'CMS Integration', 'Full SEO Suite', 'Priority Support', '3 Months Free Maintenance'], cta: 'Go Premium' },
-  { name: 'Enterprise', price: 'Custom', delivery: 'Tailored Timeline', features: ['Multi-location Sites', 'Custom Automation', 'API Integrations', 'Dedicated Manager', 'SLA-backed Support', 'Ongoing Growth Strategy'], cta: 'Contact Sales' },
+  { name: 'Starter', price: '₹9,999', delivery: '3–5 Business Days', features: ['1 Landing Page', 'Responsive Design', 'Contact Form', 'WhatsApp Integration', 'Basic SEO', 'Google Maps', '2 Revisions'], cta: 'Get Started' },
+  { name: 'Business', price: '₹17,999', delivery: '7–10 Business Days', features: ['Up to 5 Pages', 'Custom Design', 'Contact Form', 'WhatsApp Integration', 'Basic SEO', 'Speed Optimization', 'Google Analytics', '3 Revisions', '1 Month Support'], cta: 'Most Popular', featured: true },
+  { name: 'Premium', price: '₹34,999', delivery: '10–15 Business Days', features: ['Up to 10 Pages', 'Premium UI/UX', 'CMS/Blog', 'Booking System', 'Advanced SEO', 'Animations', 'API Integrations', '3 Months Support'], cta: 'Go Premium' },
+  { name: 'Enterprise', price: 'Custom', delivery: 'Custom Timeline', features: ['10+ Pages', 'Custom Features', 'Payment Gateway', 'Admin Dashboard', 'AI Integrations', 'Ongoing Maintenance', 'Dedicated Support'], cta: 'Contact Sales' },
 ]
 
 export default function Pricing() {

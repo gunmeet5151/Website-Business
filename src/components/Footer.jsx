@@ -9,7 +9,7 @@ export default function Footer() {
         <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr 1fr', gap: '40px', marginBottom: '48px' }} className="footer-grid">
           <div>
             <div style={{ fontFamily: 'Space Grotesk, sans-serif', fontWeight: 700, fontSize: '20px', marginBottom: '16px' }}>
-              <span className="grad-text">SOCH</span>SMART
+              <span className="grad-text">Web</span>Loom
             </div>
             <p style={{ color: '#666', fontSize: '14px', lineHeight: 1.7, maxWidth: '280px' }}>
               We design fast, modern, SEO-ready websites that help businesses attract customers and grow online.
@@ -41,14 +41,15 @@ export default function Footer() {
 
           <div>
             <h4 style={{ fontSize: '13px', fontWeight: 600, marginBottom: '16px', color: '#888' }}>Contact</h4>
-            <p style={{ color: '#666', fontSize: '13px', marginBottom: '10px' }}>hello@sochsmart.in</p>
-            <p style={{ color: '#666', fontSize: '13px', marginBottom: '10px' }}>+91 99999 99999</p>
-            <p style={{ color: '#666', fontSize: '13px' }}>Pune, Maharashtra, India</p>
+            <p style={{ color: '#666', fontSize: '13px', marginBottom: '10px' }}>webloom204@gmail.com</p>
+            <p style={{ color: '#666', fontSize: '13px', marginBottom: '10px' }}>+91 81710 25151</p>
+            <p style={{ color: '#666', fontSize: '13px' }}>+91 82184 10090</p>
+            <p style={{ color: '#666', fontSize: '13px' }}>Dehradun, Uttarakhand, India</p>
           </div>
         </div>
 
         <div style={{ borderTop: '1px solid #1a1a1a', paddingTop: '24px', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
-          <p style={{ color: '#555', fontSize: '12px' }}>© {new Date().getFullYear()} SOCHSMART. All rights reserved.</p>
+          <p style={{ color: '#555', fontSize: '12px' }}>© {new Date().getFullYear()} WebLoom. All rights reserved.</p>
           <p style={{ color: '#555', fontSize: '12px' }}>Websites That Grow Businesses.</p>
         </div>
       </div>

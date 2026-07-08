@@ -50,7 +50,6 @@ export default function Services() {
               <div style={{ width: '52px', height: '52px', borderRadius: '12px', background: s.color + '20', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '24px', marginBottom: '20px' }}>{s.icon}</div>
               <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontWeight: 600, fontSize: '18px', marginBottom: '10px' }}>{s.title}</h3>
               <p style={{ color: '#666', fontSize: '14px', lineHeight: 1.65 }}>{s.desc}</p>
-              <div style={{ position: 'absolute', top: '24px', right: '24px', color: '#333', fontSize: '20px' }}>→</div>
             </div>
           ))}
         </div>

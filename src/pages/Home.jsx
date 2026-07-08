@@ -15,7 +15,7 @@ import BackToTop from '../components/BackToTop'
 
 export default function Home() {
   useEffect(() => {
-    document.title = 'SOCHSMART — Websites That Grow Businesses'
+    document.title = 'WebLoom — Websites That Grow Businesses'
   }, [])
 
   return (

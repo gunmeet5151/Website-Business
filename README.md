@@ -1,6 +1,6 @@
-# SOCHSMART — Premium Agency Website
+# WebLoom — Premium Agency Website
 
-A production-ready React + Vite static site for SOCHSMART, a web design agency.
+A production-ready React + Vite static site for WebLoom, a web design agency.
 
 ## Setup
 
@@ -19,8 +19,8 @@ npm run build    # outputs to /dist
 ## Before going live
 
 1. **Contact form**: Open `src/sections/Contact.jsx` and replace `YOUR_WEB3FORMS_ACCESS_KEY` with a free key from [web3forms.com](https://web3forms.com) (takes 1 minute, just needs your email).
-2. **WhatsApp number**: Update the phone number in `src/components/Loader.jsx` (`WhatsAppButton`, currently `919999999999`).
-3. **Domain**: Update `https://sochsmart.in` references in `index.html` and `public/sitemap.xml` to your real domain.
+2. **WhatsApp number**: Update the phone number in `src/components/Loader.jsx` (`WhatsAppButton`, currently `918171025151`).
+3. **Domain**: Update `https://webloom.in` references in `index.html` and `public/sitemap.xml` to your real domain.
 4. **Contact info**: Update email/phone/address in `src/components/Footer.jsx`.
 5. **OG image**: Add a real `og-image.jpg` to `/public` (referenced in `index.html`).
 
