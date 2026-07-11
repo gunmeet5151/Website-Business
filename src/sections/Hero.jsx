@@ -20,7 +20,7 @@ export default function Hero() {
   const scrollTo = (id) => document.querySelector(id)?.scrollIntoView({ behavior: 'smooth' })
 
   return (
-    <section ref={heroRef} style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden', textAlign: 'center', padding: '120px 24px 80px' }}>
+    <section ref={heroRef} className="hero-section" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden', textAlign: 'center', padding: 'clamp(100px, 20vw, 140px) clamp(16px, 4vw, 24px) 80px' }}>
       
       {/* Background orbs */}
       <div className="orb" style={{ position: 'absolute', width: '600px', height: '600px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(59,130,246,0.12) 0%, transparent 70%)', top: '5%', left: '-10%', transition: 'transform 0.6s ease', pointerEvents: 'none' }} />
@@ -70,6 +70,10 @@ export default function Hero() {
 
       <style>{`
         @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: 0.4 } }
+        .hero-section { min-height: 100vh; }
+        @media (max-width: 768px) {
+          .hero-section { min-height: auto; }
+        }
       `}</style>
     </section>
   )
