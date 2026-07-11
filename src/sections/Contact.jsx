@@ -30,7 +30,7 @@ export default function Contact() {
     }
 
     // Generate WhatsApp message
-    const message = `Hi PixelForge Studios! 👋\n\nName: ${whatsappForm.name}\n\nPhone: ${whatsappForm.phone}\n\nEmail: ${whatsappForm.email}\n\nProject Details:\n${whatsappForm.description}\n\nI'd like to discuss my project with you.`
+    const message = `Hi WebLoom Team ! 👋\n\nName: ${whatsappForm.name}\n\nPhone: ${whatsappForm.phone}\n\nEmail: ${whatsappForm.email}\n\nProject Details:\n${whatsappForm.description}\n\nI'd like to discuss my project with you.`
     
     // WhatsApp number with country code for India
     const whatsappNumber = '918218410090'

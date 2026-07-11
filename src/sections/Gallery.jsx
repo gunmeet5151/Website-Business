@@ -86,10 +86,10 @@ export const demoSites = [
     industry: 'Architecture Studio',
     desc: 'A portfolio-first architecture website with full-bleed project imagery, studio philosophy, team, and press features.',
     palette: ['#f2f0ee', '#1a1a1a', '#888888'],
-    accent: '#1a1a1a',
+    accent: '#b0b0b0',
     tag: 'Architecture',
     gradient: 'linear-gradient(135deg, #111111, #222222)',
-    accentGrad: 'linear-gradient(135deg, #888, #ccc)',
+    accentGrad: 'linear-gradient(135deg, #888888, #e8e8e8)',
   },
   {
     slug: 'hotel',
